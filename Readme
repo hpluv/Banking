@@ -56,3 +56,6 @@ Current Challenges:
 We are also interested in finding customers who are more likely to buy the investment product. Determine the segment(s) of customers our client should prioritize.
 
 What makes the customers buy? Tell us which feature we should be focusing more on.
+
+Uses 3 models: Logistic Regression, Random Forest, and Histogram Gradient Boosting. For each model, there are results with and without call duration, covering: accuracy, 5-fold-cross-validation, precision, recall, F1-scotre, ROC-AUC, and PR-AUC.
+I also included the model comparisons, findings, and recommendations.
